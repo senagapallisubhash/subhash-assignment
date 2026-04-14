@@ -1,0 +1,18 @@
+================= ASSIGNMENT OUTPUT =================
+
+Q1: Nodes at Distance K from Root
+---------------------------------
+Nodes at distance 2: 4 5 6 7 
+
+
+Q2: Bitcoin Price in INR (API)
+------------------------------
+Bitcoin Price in INR: 6995395
+In Words: Sixty Nine Lakh Ninety Five Thousand Three Hundred Ninety Five
+
+
+Q3: Orchard Sizes (DFS - Connected Components)
+----------------------------------------------
+Orchard Sizes: 5 3
+
+====================================================
